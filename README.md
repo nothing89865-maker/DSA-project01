@@ -45,39 +45,6 @@ This project manages railway ticket bookings, cancellations, confirmed passenger
 - Dev-C++ or Visual Studio Code
 - Windows / Linux
 
-##  How to Run
-
-**Step 1:** Clone the repository.
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_LINK
-```
-
-**Step 2:** Open the project folder.
-
-```bash
-cd Railway-Reservation-System
-```
-
-**Step 3:** Compile the C program.
-
-```bash
-gcc railway.c -o railway
-```
-
-**Step 4:** Run the program.
-
-Windows:
-
-```bash
-railway.exe
-```
-
-Linux:
-
-```bash
-./railway
-```
 
 ##  Main Menu
 
