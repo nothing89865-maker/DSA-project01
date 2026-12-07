@@ -6,7 +6,7 @@ This project manages railway ticket bookings, cancellations, confirmed passenger
 
 ## Project Information
 
-- **Project Name:** Railway Reservation & Waiting List System
+- **Project Name:** Railway Reservation & Waiting List System 
 - **Language:** C
 - **Project Type:** DSA Project
 - **IDE:** Dev-C++ / VS Code
